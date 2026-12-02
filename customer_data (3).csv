@@ -1,0 +1,21 @@
+CustomerID,Tenure,MonthlyCharges,Contract,Complaints,PaymentDelays,UsageDecline
+C101,2,950,Month-to-month,5,3,Yes
+C102,24,650,One year,1,0,No
+C103,5,1100,Month-to-month,4,2,Yes
+C104,36,500,Two year,0,0,No
+C105,8,1200,Month-to-month,6,4,Yes
+C106,12,750,One year,2,1,No
+C107,48,450,Two year,0,0,No
+C108,3,1300,Month-to-month,5,3,Yes
+C109,18,700,One year,1,0,No
+C110,30,600,Two year,0,0,No
+C111,6,1150,Month-to-month,4,2,Yes
+C112,42,550,Two year,1,0,No
+C113,9,1000,Month-to-month,3,2,Yes
+C114,15,800,One year,2,1,No
+C115,60,400,Two year,0,0,No
+C116,4,1250,Month-to-month,6,4,Yes
+C117,27,680,One year,1,0,No
+C118,11,1050,Month-to-month,4,3,Yes
+C119,54,480,Two year,0,0,No
+C120,7,1180,Month-to-month,5,2,Yes
