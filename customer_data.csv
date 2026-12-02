@@ -1,0 +1,101 @@
+CustomerID,Tenure,MonthlyCharges,Contract,Complaints,PaymentDelays,UsageDecline
+C101,6,1316,Two year,4,2,Yes
+C102,47,620,One year,6,0,No
+C103,40,1286,Month-to-month,2,1,No
+C104,27,408,Two year,0,1,Yes
+C105,26,1277,One year,0,3,No
+C106,52,1266,One year,1,1,No
+C107,6,1259,Month-to-month,0,0,Yes
+C108,42,1132,Month-to-month,3,1,No
+C109,13,919,Month-to-month,0,0,Yes
+C110,6,1176,Two year,2,0,No
+C111,32,705,Month-to-month,3,1,No
+C112,59,1259,Month-to-month,3,0,No
+C113,45,1011,Month-to-month,0,0,Yes
+C114,46,905,One year,4,0,No
+C115,44,956,Month-to-month,3,0,Yes
+C116,48,1026,Two year,4,0,Yes
+C117,31,441,One year,0,0,Yes
+C118,8,553,One year,0,2,No
+C119,51,670,Month-to-month,5,0,Yes
+C120,28,526,One year,1,4,No
+C121,31,884,One year,1,3,No
+C122,23,1135,One year,2,1,Yes
+C123,11,1120,Month-to-month,3,0,Yes
+C124,56,918,Month-to-month,6,1,Yes
+C125,47,1341,Month-to-month,1,3,No
+C126,39,1022,Month-to-month,5,1,No
+C127,25,487,Month-to-month,0,2,Yes
+C128,50,1242,Month-to-month,2,1,No
+C129,33,1032,Month-to-month,3,1,Yes
+C130,27,1098,One year,0,0,No
+C131,28,1022,Month-to-month,0,2,No
+C132,14,1009,Two year,2,0,No
+C133,6,499,One year,6,2,No
+C134,34,1015,Month-to-month,3,3,No
+C135,54,1275,One year,5,0,Yes
+C136,4,734,Month-to-month,4,1,Yes
+C137,52,1063,Two year,2,0,Yes
+C138,50,433,Month-to-month,4,2,No
+C139,17,782,One year,0,0,No
+C140,38,880,Month-to-month,0,3,No
+C141,10,1481,Month-to-month,4,0,No
+C142,46,636,Month-to-month,4,4,Yes
+C143,43,704,Two year,1,2,No
+C144,22,849,One year,2,1,Yes
+C145,5,1492,Month-to-month,3,2,Yes
+C146,59,1339,Month-to-month,5,2,No
+C147,27,438,Month-to-month,3,4,No
+C148,54,657,One year,2,0,No
+C149,41,1304,Month-to-month,1,1,Yes
+C150,47,464,Month-to-month,2,0,No
+C151,46,1342,Two year,3,1,Yes
+C152,12,709,Two year,5,0,No
+C153,22,1410,Month-to-month,2,1,No
+C154,29,723,One year,1,1,Yes
+C155,30,878,Month-to-month,1,1,Yes
+C156,3,1128,One year,4,1,Yes
+C157,33,539,Month-to-month,4,2,No
+C158,10,1013,One year,0,2,No
+C159,45,956,One year,0,1,No
+C160,41,1263,One year,3,1,No
+C161,56,1496,Month-to-month,0,3,No
+C162,45,1131,Two year,4,0,Yes
+C163,22,850,Month-to-month,1,0,No
+C164,59,847,Month-to-month,0,0,Yes
+C165,25,860,One year,5,1,No
+C166,20,1296,Month-to-month,0,0,No
+C167,55,753,Two year,1,2,No
+C168,23,583,Two year,0,2,No
+C169,5,768,Month-to-month,0,0,Yes
+C170,29,425,Two year,0,3,No
+C171,48,516,Month-to-month,0,2,No
+C172,12,499,One year,0,0,No
+C173,28,1249,Month-to-month,0,0,Yes
+C174,8,1195,Two year,3,0,Yes
+C175,42,1167,Month-to-month,3,0,Yes
+C176,29,908,Month-to-month,1,0,Yes
+C177,20,1189,Month-to-month,1,3,No
+C178,14,577,Two year,2,0,No
+C179,34,1391,Two year,5,0,No
+C180,41,951,One year,5,2,No
+C181,57,1432,Two year,0,1,No
+C182,27,567,Two year,0,3,Yes
+C183,10,947,One year,1,2,No
+C184,50,1166,Month-to-month,1,1,Yes
+C185,38,945,One year,3,0,Yes
+C186,43,891,One year,2,4,No
+C187,6,583,Month-to-month,0,2,No
+C188,19,819,Month-to-month,1,4,Yes
+C189,47,662,One year,2,0,No
+C190,50,731,Month-to-month,0,3,No
+C191,27,1152,Two year,4,1,No
+C192,49,1093,Month-to-month,0,0,No
+C193,51,1068,Month-to-month,5,1,No
+C194,24,798,Two year,0,2,Yes
+C195,54,1456,Month-to-month,5,0,No
+C196,18,496,Month-to-month,5,1,No
+C197,15,777,One year,6,2,No
+C198,41,529,Two year,4,0,No
+C199,39,773,Month-to-month,4,1,Yes
+C200,9,1459,Month-to-month,3,0,No
